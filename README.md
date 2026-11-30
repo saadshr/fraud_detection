@@ -57,10 +57,25 @@ Sur une installation où les dépendances sont déjà disponibles avec `python`,
 
 ### Vérifier la page
 
-1. Dans **Vue d’ensemble**, lire le contexte du projet et les étapes de préparation des données.
-2. Dans **Simulateur**, choisir **Exemple normal** ou **Exemple de fraude**, puis cliquer sur **Analyser**. Comparer la classe prédite, le score de fraude et la classe réelle.
-3. Choisir **Saisie manuelle**, entrer `1, 2` et cliquer sur **Analyser** pour vérifier la validation. Pour une prédiction valide, copier une ligne de `data/processed/X_test.csv` sans l’en-tête.
-4. Dans **Résultats**, vérifier les quatre métriques, la matrice de confusion et la courbe ROC.
+Le tableau de bord **Sentinel** comporte cinq vues accessibles dans la barre latérale :
+
+1. **Executive overview** : volumes du jeu de test, fraudes réelles, rappel, activité horaire et qualité du modèle.
+2. **Fraud analytics** : filtres par classe réelle et décision du modèle, distributions normalisées par classe, exploration des variables et export CSV des transactions filtrées.
+3. **Model performance** : précision, rappel, F1, ROC-AUC, courbes ROC et précision–rappel, matrice de confusion et rapport de classification.
+4. **Transaction prediction** : choisir **Legitimate example** ou **Fraud example**, puis **Analyze transaction**. Le mode **Manual input** accepte exactement 30 valeurs déjà prétraitées dans l’ordre affiché. Une ligne de `X_test.csv` sans en-tête fournit un exemple valide ; `1, 2`, `NaN` et l’infini sont rejetés.
+5. **Model explainability** : importance native des variables, nombre de variables affichées et export. SHAP reste facultatif et n’est utilisé que s’il est déjà installé.
+
+Les métriques sont recalculées à partir du modèle sauvegardé et du jeu de test, sans modifier `model.predict()`. Les montants en euros et le temps écoulé ne sont affichés qu’après réconciliation de chaque variable et classe du jeu de test avec les données brutes, le split déterministe et le scaler d’origine. Si cette vérification échoue, les courbes temporelles sont indisponibles et les montants restent en unités standardisées. Aucun horodatage calendaire n’est inventé.
+
+Les filtres analytiques concernent uniquement **Fraud analytics**. Les métriques de performance restent calculées sur le jeu de test complet. Les routes `/analytics`, `/performance`, `/prediction` et `/explainability` sont directement accessibles ; les filtres ne sont pas encodés dans l’URL.
+
+La configuration visuelle se trouve dans `.streamlit/config.toml` ; lancer Streamlit depuis la racine du dépôt pour la charger. Python 3.12 et Streamlit 1.57.0 ont servi à la vérification locale. Altair, déjà fourni avec Streamlit, est déclaré comme dépendance directe.
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+Les tests requièrent les données et modèles locaux. Voir [l’audit et la vérification de Sentinel](docs/dashboard-qa.md), avec une capture desktop et une capture mobile dans `screenshots/`.
 
 ### API facultative
 
@@ -74,9 +89,9 @@ Swagger est accessible sur [127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). `G
 
 ## Captures d’écran
 
-[![Aperçu du tableau de bord Streamlit](screenshots/dashboard.png)](screenshots/dashboard.png)
+[![Aperçu du tableau de bord Streamlit](screenshots/redesign-overview.png)](screenshots/redesign-overview.png)
 
-[Voir la capture de l’API dans Swagger](screenshots/api.png)
+[Voir l’aperçu mobile](screenshots/redesign-mobile-overview.png). Les anciennes captures et les captures de travail restent locales et sont ignorées par Git.
 
 ## Résultats
 

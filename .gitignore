@@ -15,4 +15,14 @@ outputs/
 models/
 *.pkl
 .env
+.env.*
+!.env.example
+*.log
+.pytest_cache/
+.playwright-mcp/
+
+# Keep two intentional documentation previews; retain other captures locally.
+/screenshots/*
+!/screenshots/redesign-overview.png
+!/screenshots/redesign-mobile-overview.png
 .DS_Store
