@@ -32,11 +32,11 @@ app = FastAPI(
 try:
     model = joblib.load('models/fraud_model.pkl')
     n_features = model.n_features_in_
-    print(f"✅ Modèle chargé — {n_features} features attendues")
+    print(f"Model loaded - {n_features} input features expected")
 except:
     model = None
     n_features = 30
-    print("⚠️  Modèle non trouvé")
+    print("Model unavailable")
 
 # ── SCHÉMAS ──────────────────────────────────────────────
 class Transaction(BaseModel):
