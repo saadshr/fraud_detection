@@ -1,0 +1,16 @@
+{
+  "src/01_data_exploration.py": "ecf0abf46e9bbd49cd41677de78ff1fc334af421b7396b05391f8c1da28a3ff7",
+  "src/02_data_cleaning.py": "2b5067230d721606a79d854a58e56966809629539833d26882ce8fe0d2a955c5",
+  "src/03_eda.py": "4e6b67cc3c8e593aaba82de9816fecfc9bf06c381400c7cc098ab320ccfe1082",
+  "src/04_feature_engineering.py": "bfa84f7a2c0071f3c0055ecc21ea29f1a194de26d057198e2dd95387ff8d846b",
+  "src/05_train_models.py": "7fd9d0f4a44a578d24bd3b33018f146739777e1bda3da39a22307375f8ec041e",
+  "src/06_evaluate.py": "63c3127007c60bb5bb3e67c747f0536fb5f071471d32d6c8e9b44543f77d091c",
+  "dashboard/data.py": "f190c5280e814a2888f9753277a0dc37fc49d2cd52157f059b86a4bea99bf461",
+  "api/main.py": "f8b7ec5b0af0a2feb1ba01f450dbbe148e5471f7ed56213dd3e3adfa5ca0c5c2",
+  "models/fraud_model.pkl": "280cfc28523c7ac2909b7a443daa57f004182b62f1da73d2c09e2031745b0a4b",
+  "models/scaler.pkl": "0f0675d98b4de6b4ea59499c1da033f6fcf2c629687d18f1cde25281c7c3dbb1",
+  "data/processed/X_test.csv": "4f743442654cd7b0b3663ebf1b932749f07b59599d1ff618291dd8d56102a264",
+  "data/processed/X_train.csv": "964698febee96add1763afe2f70e48fdf3e3709279974ffdafeb1abdd9832ca0",
+  "data/processed/y_test.csv": "c1df4f4178c5f3c67e7c1ac1c6096877cbaed50249d5d00fe805ebffadf337be",
+  "data/processed/y_train.csv": "50488dccb30673f8569fd368cb29388fb3c34b7721b227e2ba07567c881e2e19"
+}

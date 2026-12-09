@@ -1,0 +1,296 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1080,
+      "route": "overview",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1440,
+      "height": 1080,
+      "route": "analytics",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1440,
+      "height": 1080,
+      "route": "performance",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1440,
+      "height": 1080,
+      "route": "prediction",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1440,
+      "height": 1080,
+      "route": "explainability",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "overview",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "analytics",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "performance",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "prediction",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "explainability",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "overview",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "analytics",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "performance",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "prediction",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "explainability",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "overview",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "analytics",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "performance",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "prediction",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "explainability",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "route": "overview",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "route": "analytics",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "route": "performance",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "route": "prediction",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "route": "explainability",
+      "overflow": false,
+      "mainOverflow": false,
+      "font": true,
+      "sidebarBackground": "rgb(255, 255, 255)",
+      "barBelowHeader": true
+    }
+  ],
+  "interactions": [
+    "Fraud filter: 95 rows; missed-fraud filter and CSV: 19 rows",
+    "Full-test metrics and classification report render unchanged",
+    "Legitimate/fraud/manual predictions: 1.24%, 99.95%, 1.24%; invalid count rejected",
+    "Keyboard slider updates; importance CSV: 30 features; SHAP unavailable honestly",
+    "Mobile sidebar opens and navigates to prediction"
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "browser": "158.0.4370.61",
+  "passed": true
+}

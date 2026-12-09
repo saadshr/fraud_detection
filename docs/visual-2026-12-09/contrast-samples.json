@@ -1,0 +1,32 @@
+[
+  {
+    "role": "body",
+    "foreground": "#242936",
+    "background": "#F7F6F2",
+    "ratio": 13.43
+  },
+  {
+    "role": "secondary",
+    "foreground": "#626875",
+    "background": "#F7F6F2",
+    "ratio": 5.17
+  },
+  {
+    "role": "action",
+    "foreground": "#FFFFFF",
+    "background": "#344DD2",
+    "ratio": 6.69
+  },
+  {
+    "role": "risk",
+    "foreground": "#97382E",
+    "background": "#FAECE8",
+    "ratio": 6.24
+  },
+  {
+    "role": "sidebar caption",
+    "foreground": "#626875",
+    "background": "#FFFFFF",
+    "ratio": 5.59
+  }
+]
