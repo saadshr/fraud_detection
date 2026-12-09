@@ -1,25 +1,49 @@
 [theme]
 base = "light"
-primaryColor = "#087F78"
-backgroundColor = "#F5F7FA"
-secondaryBackgroundColor = "#EAF0F5"
-textColor = "#182C45"
+primaryColor = "#344DD2"
+backgroundColor = "#F7F6F2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#242936"
 font = "sans-serif"
-headingFont = "sans-serif"
-borderColor = "#DFE6EE"
-baseRadius = "0.65rem"
-buttonRadius = "0.45rem"
+headingFont = "Sentinel Grotesk"
+borderColor = "#DEDFDF"
+baseRadius = "0.6rem"
+buttonRadius = "0.4rem"
 showWidgetBorder = true
+showSidebarBorder = true
+baseFontSize = 16
+headingFontSizes = ["2.6rem", "1.4rem", "1.05rem", "1rem", "1rem", "1rem"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "2.1rem"
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#F0F0ED"
+chartCategoricalColors = ["#344DD2", "#B34437", "#353F52"]
+blueColor = "#344DD2"
+blueTextColor = "#293DAA"
+blueBackgroundColor = "#EBEDFD"
+redColor = "#B34437"
+redTextColor = "#97382E"
+redBackgroundColor = "#FAECE8"
+greenColor = "#344DD2"
+greenTextColor = "#293DAA"
+greenBackgroundColor = "#EBEDFD"
+
+[[theme.fontFaces]]
+family = "Sentinel Grotesk"
+url = "app/static/fonts/SpaceGrotesk-Variable.ttf"
+weight = "300 700"
 
 [theme.sidebar]
-backgroundColor = "#101F33"
-secondaryBackgroundColor = "#20334B"
-textColor = "#E3EAF3"
-primaryColor = "#68D5C4"
-borderColor = "#304158"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F1FB"
+textColor = "#242936"
+primaryColor = "#344DD2"
+borderColor = "#DEDFDF"
 
 [server]
 headless = true
+enableStaticServing = true
+folderWatchBlacklist = ["screenshots", "mockups", "docs/visual-2026-12-09"]
 
 [browser]
 gatherUsageStats = false

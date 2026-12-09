@@ -46,7 +46,7 @@ pages = [
 nav = st.navigation({"WORKSPACE": pages})
 with st.sidebar:
     st.markdown("<div class='sidebar-label'>EVALUATION ENVIRONMENT</div>", unsafe_allow_html=True)
-    st.badge("Model loaded", icon=":material/check_circle:", color="green")
+    st.badge("Model loaded", icon=":material/check_circle:", color="blue")
     st.markdown(f"**{type(model).__name__.replace('Classifier', '')}**")
     st.caption(f"{model.n_features_in_} input features · {len(y):,} test rows")
     st.caption("Saved model · Original decision rule")

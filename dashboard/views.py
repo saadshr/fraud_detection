@@ -27,7 +27,7 @@ def summary(m):
     </div>''', unsafe_allow_html=True)
 
 def model_strip(m):
-    with st.container(border=True):
+    with st.container(border=True, key="sentinel_quality"):
         st.subheader("Model quality at a glance")
         cols = st.columns(4)
         for col, label, value, help_text in zip(cols,
@@ -49,17 +49,17 @@ def overview(model, X, y, predicted, scores, context, **_):
     heading("PORTFOLIO INTELLIGENCE", "A clearer view of transaction risk.", "Monitor fraud exposure, understand model tradeoffs, and investigate individual predictions.")
     m = metrics(y, predicted, scores)
     summary(m)
-    left, right = st.columns([1.8, 1], gap="medium")
-    with left.container(border=True):
+    left, right = st.columns([2.1, 1], gap="medium")
+    with left.container(border=True, key="sentinel_activity"):
         st.subheader("Fraud activity across the observation window")
         if context is not None:
             frame = transaction_frame(X, y, predicted, scores, context)
-            charts.show(charts.trend(hourly_summary(frame)), key="overview_trend", height=240)
+            charts.show(charts.trend(hourly_summary(frame)), key="overview_trend", height=260)
             st.caption("Actual fraudulent test transactions · 2-hour bins · elapsed time, not calendar dates")
         else:
             st.info("Hourly activity is unavailable because raw transaction time could not be verified.")
             st.caption("Model metrics below still use the complete saved test set.")
-    with right.container(border=True):
+    with right.container(border=True, key="sentinel_composition"):
         mix(m)
         st.metric("Model alerts", f"{m['alerts']:,}", help="All test transactions classified as fraud")
     insight(f"<b>{m['tp']} frauds detected. {m['fn']} missed.</b> Of {m['alerts']} alerts, {m['fp']} were legitimate transactions. Precision of {m['precision']:.1%} describes the resulting review workload.")
@@ -164,7 +164,7 @@ def prediction(model, X, y, predicted, scores, context, **_):
     actual = {"Legitimate example": 0, "Fraud example": 1}.get(choice)
     a, b = st.columns([1.2, 1], gap="medium")
     transaction, row_id = None, None
-    with a.container(border=True):
+    with a.container(border=True, key="sentinel_inputs"):
         st.subheader("01 / Transaction inputs")
         if actual is not None:
             candidates = X.index[y == actual].tolist()
@@ -189,7 +189,7 @@ def prediction(model, X, y, predicted, scores, context, **_):
             with st.expander("Inspect all preprocessed inputs"):
                 st.dataframe(transaction.T.rename(columns={row_id: "Value"}))
     # Results are scoped to current inputs; rerunning after a selection change removes stale results.
-    with b.container(border=True):
+    with b.container(border=True, key="sentinel_assessment"):
         st.subheader("02 / Model assessment")
         if not submitted:
             st.markdown("### Ready for analysis")
