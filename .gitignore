@@ -25,4 +25,5 @@ models/
 /screenshots/*
 !/screenshots/redesign-overview.png
 !/screenshots/redesign-mobile-overview.png
+!/screenshots/showcase-2026-12-09/
 .DS_Store

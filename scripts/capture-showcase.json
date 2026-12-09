@@ -1,0 +1,32 @@
+[
+  {
+    "name": "sentinel-overview-4k",
+    "url": "http://127.0.0.1:8511/",
+    "viewport": {"width": 1920, "height": 1080},
+    "dpr": 2,
+    "ready": [
+      "h1:has-text(\"A clearer view of transaction risk.\")",
+      ".summary-grid strong:has-text(\"56,746\")",
+      ".st-key-sentinel_activity .vega-embed svg.marks",
+      ".st-key-sentinel_quality [data-testid=stMetricValue]:has-text(\"0.9806\")",
+      ".mix-row b:has-text(\"95\")",
+      ".page-footer"
+    ],
+    "stable": "[data-testid=stMainBlockContainer]"
+  },
+  {
+    "name": "sentinel-performance-4k",
+    "url": "http://127.0.0.1:8511/performance",
+    "viewport": {"width": 1920, "height": 1080},
+    "dpr": 2,
+    "ready": [
+      "h1:has-text(\"Model performance\")",
+      "[data-testid=stMetricValue]:has-text(\"54.68%\")",
+      ":nth-match(.vega-embed svg.marks, 2)",
+      ".fraud-matrix td:has-text(\"56,588\")",
+      "[data-testid=stDataFrame]",
+      ".page-footer"
+    ],
+    "stable": "[data-testid=stMainBlockContainer]"
+  }
+]

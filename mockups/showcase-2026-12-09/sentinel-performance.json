@@ -1,0 +1,16 @@
+{
+  "source": "sentinel-performance-4k.png",
+  "source_sha256": "d68e14e45a9fd84d9ae7ed63bba03ec9177d25ddb9fbf1ea6760e8f9a75e35cd",
+  "output": "sentinel-performance.png",
+  "output_size": [
+    4480,
+    2520
+  ],
+  "source_size": [
+    3840,
+    2160
+  ],
+  "scale": 1,
+  "style": "light",
+  "interior_pixels_preserved": true
+}

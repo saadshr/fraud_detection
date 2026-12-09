@@ -1,0 +1,16 @@
+{
+  "source": "sentinel-overview-4k.png",
+  "source_sha256": "7d37392dd4f5fcc833487a1eec002d3e9a74afe95d8a3bc2d69e6d8885ed2eaa",
+  "output": "sentinel-overview.png",
+  "output_size": [
+    4480,
+    2520
+  ],
+  "source_size": [
+    3840,
+    2160
+  ],
+  "scale": 1,
+  "style": "light",
+  "interior_pixels_preserved": true
+}

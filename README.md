@@ -69,7 +69,7 @@ Les métriques sont recalculées à partir du modèle sauvegardé et du jeu de t
 
 Les filtres analytiques concernent uniquement **Fraud analytics**. Les métriques de performance restent calculées sur le jeu de test complet. Les routes `/analytics`, `/performance`, `/prediction` et `/explainability` sont directement accessibles ; les filtres ne sont pas encodés dans l’URL.
 
-La configuration visuelle se trouve dans `.streamlit/config.toml` ; lancer Streamlit depuis la racine du dépôt pour la charger. Python 3.12 et Streamlit 1.57.0 ont servi à la vérification locale. Altair, déjà fourni avec Streamlit, est déclaré comme dépendance directe.
+La configuration visuelle se trouve dans `.streamlit/config.toml` ; lancer Streamlit depuis la racine du dépôt pour la charger. Python 3.12 et Streamlit 1.57.0 ont servi à la vérification locale. Altair, déjà fourni avec Streamlit, est déclaré comme dépendance directe. L’identité éditoriale ivoire/cobalt du 9 décembre utilise une police locale sous licence OFL, une navigation claire et des couleurs sémantiques distinctes pour le volume et le risque. Le [rapport visuel et 4K](docs/visual-2026-12-09/README.md) décrit les contrôles de préservation et le workflow de capture.
 
 ```powershell
 python -m unittest discover -s tests -v
@@ -89,9 +89,9 @@ Swagger est accessible sur [127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). `G
 
 ## Captures d’écran
 
-[![Aperçu du tableau de bord Streamlit](screenshots/redesign-overview.png)](screenshots/redesign-overview.png)
+[![Aperçu du tableau de bord Streamlit](mockups/showcase-2026-12-09/sentinel-overview-preview.webp)](mockups/showcase-2026-12-09/sentinel-overview.png)
 
-[Voir l’aperçu mobile](screenshots/redesign-mobile-overview.png). Les anciennes captures et les captures de travail restent locales et sont ignorées par Git.
+[Voir les performances du modèle](mockups/showcase-2026-12-09/sentinel-performance.png). Les deux sources natives 3840 × 2160 et leur manifeste se trouvent dans `screenshots/showcase-2026-12-09/`. Les nouvelles captures de travail ne sont pas publiées ; les anciennes captures restent comme historique.
 
 ## Résultats
 
