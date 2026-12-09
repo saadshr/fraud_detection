@@ -89,9 +89,29 @@ Swagger est accessible sur [127.0.0.1:8000/docs](http://127.0.0.1:8000/docs). `G
 
 ## Captures d’écran
 
-[![Aperçu du tableau de bord Streamlit](mockups/showcase-2026-12-09/sentinel-overview-preview.webp)](mockups/showcase-2026-12-09/sentinel-overview.png)
+La version finale de **Sentinel** est présentée ci-dessous : captures réelles de l’application Streamlit, puis mockups pour le portfolio. Cliquer sur une image pour ouvrir son fichier en pleine résolution.
 
-[Voir les performances du modèle](mockups/showcase-2026-12-09/sentinel-performance.png). Les deux sources natives 3840 × 2160 et leur manifeste se trouvent dans `screenshots/showcase-2026-12-09/`. Les nouvelles captures de travail ne sont pas publiées ; les anciennes captures restent comme historique.
+### Captures natives 4K
+
+Capturées avec un viewport de 1920 × 1080 et un DPR de 2, les images mesurent **3840 × 2160 pixels**, sans agrandissement artificiel.
+
+**Executive overview — volumes, activité frauduleuse et indicateurs du modèle**
+
+[![Sentinel — capture native 4K de la vue générale, avec navigation latérale et graphiques](screenshots/showcase-2026-12-09/sentinel-overview-4k.png)](screenshots/showcase-2026-12-09/sentinel-overview-4k.png)
+
+**Model performance — métriques, courbes ROC et précision–rappel**
+
+[![Sentinel — capture native 4K des performances du modèle](screenshots/showcase-2026-12-09/sentinel-performance-4k.png)](screenshots/showcase-2026-12-09/sentinel-performance-4k.png)
+
+### Mockups du dashboard
+
+Les mockups mesurent **4480 × 2520 pixels**. Le cadre est ajouté autour de la capture ; les pixels de l’interface sont conservés. Les aperçus WebP ci-dessous ouvrent les PNG complets.
+
+[![Mockup Sentinel — vue générale du dashboard Streamlit](mockups/showcase-2026-12-09/sentinel-overview-preview.webp)](mockups/showcase-2026-12-09/sentinel-overview.png)
+
+[![Mockup Sentinel — performances du modèle et courbes d’évaluation](mockups/showcase-2026-12-09/sentinel-performance-preview.webp)](mockups/showcase-2026-12-09/sentinel-performance.png)
+
+Ces captures montrent le viewport, pas la totalité des pages : la matrice de confusion complète et le rapport détaillé se consultent en faisant défiler l’application. Le [manifeste de capture](screenshots/showcase-2026-12-09/capture-manifest.json) et le [rapport de validation visuelle](docs/visual-2026-12-09/README.md) documentent les dimensions, la provenance et les vérifications. Les captures temporaires de QA ne sont pas publiées ; les anciennes captures restent comme historique.
 
 ## Résultats
 
